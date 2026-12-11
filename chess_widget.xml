@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="6dp"
+    android:background="#171923" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView android:id="@+id/status" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="KAISER CHESS · Brancas jogam"
+        android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="12sp"
+        android:gravity="center" android:padding="4dp"/>
+    <LinearLayout android:id="@+id/board" android:orientation="vertical"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/undo" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="40dp" android:text="Voltar"/>
+        <Button android:id="@+id/restart" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="40dp" android:text="Reiniciar"/>
+    </LinearLayout>
+</LinearLayout>
